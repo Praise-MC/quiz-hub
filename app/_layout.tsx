@@ -25,15 +25,15 @@ export default function RootLayout() {
 
   return (
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <Stack initialRouteName='signup'>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false}} />
+      <Stack>
+         <Stack.Screen name="index" options={{ headerShown: false }} />
         <Stack.Screen name="login" options={{ headerShown: false }} />
-         <Stack.Screen name="signup" options={{ headerShown: false }} />
           <Stack.Screen name="forgotpassword" options={{ headerShown: false }} />
            <Stack.Screen name="forgotpassword2" options={{ headerShown: false }} />
           <Stack.Screen name="homescreen" options={{ headerShown: false }} />
            <Stack.Screen name="quiz" options={{ headerShown: false }} />
             <Stack.Screen name="result" options={{ headerShown: false }} />
+        <Stack.Screen name="(tabs)" options={{ headerShown: false}} />
         <Stack.Screen name="+not-found" />
       </Stack>
       <StatusBar style="auto" />

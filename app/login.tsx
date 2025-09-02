@@ -74,7 +74,7 @@ const Login = () => {
         <TouchableOpacity onPress={() => router.push('/forgotpassword')}>
           <Text style={styles.forgotText}>Forgot password?</Text>
         </TouchableOpacity>
-        <TouchableOpacity onPress={() => router.push('/signup')}>
+        <TouchableOpacity onPress={() => router.push('/')}>
           <Text style={styles.signupText}>Don't have an account?</Text>
         </TouchableOpacity>
       </View>
