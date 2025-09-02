@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "quiz-hub",
+    "name": "Quiz Hub",
     "slug": "quiz-hub",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -37,6 +37,12 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "bbc1574e-bfe0-43fa-856b-f2752486a601"
+      }
     }
   }
 }
